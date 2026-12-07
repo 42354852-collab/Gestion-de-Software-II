@@ -4,3 +4,4 @@ Repositorio con los desarrollos en Python (POO y Tkinter) para la materia Gesti�
 
 ## Estructura del proyecto
 - `tp1_biblioteca/`: Sistema de gestión de biblioteca (POO).
+- `tp1_facultad/`: Sistema de gestión de facultad (POO).
